@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Consumo API con Paginación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>MercaPlus</h1>
+
+    <label>Elementos por página:</label>
+    <select id="limit">
+        <option value="5">5</option>
+        <option value="10" selected>10</option>
+        <option value="20">20</option>
+    </select>
+
+    <div id="contenedor"></div>
+
+    <p id="pagina"></p>
+
+    <button id="first">Primera</button>
+    <button id="prev">Anterior</button>
+
+    <button id="jumpBack">-5</button>
+    <button id="jumpForward">+5</button>
+
+    <button id="next">Siguiente</button>
+    <button id="last">Última</button>
+
+    <p id="loading">Cargando...</p>
+    <p id="error"></p>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>
